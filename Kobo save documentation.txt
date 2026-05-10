@@ -1,0 +1,5 @@
+now i have first issue, it was a succesul create account and login but when i tried logginig in again i got network error always ...
+
+also on the transfers, i want you to use pin before user can transfer that means user can set pin so they use it for transfers,
+
+the ui looks scanty add real profile where we have profile image welcome header like welcome {username} you get also try connect to api where we can use real world transfer naa

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kobo-Save | Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar glass-card">
+        <span class="logo">Kobo-Save</span>
+        <button id="logoutBtn" class="btn-gradient">Logout</button>
+    </nav>
+    <main class="dashboard-main">
+        <section class="wallet-section glass-card">
+            <h3>Wallet Balance</h3>
+            <div id="walletBalance" class="wallet-amount">₦0</div>
+            <button id="depositBtn" class="btn-gradient">Deposit</button>
+            <button id="withdrawBtn" class="btn-gradient">Withdraw</button>
+        </section>
+        <section class="savings-section glass-card">
+            <h3>Savings Goals</h3>
+            <form id="createSavingsForm">
+                <input type="text" name="title" placeholder="Goal Title" required>
+                <input type="number" name="targetAmount" placeholder="Target Amount" required>
+                <button type="submit" class="btn-gradient">Create Goal</button>
+            </form>
+            <div id="savingsList"></div>
+        </section>
+        <section class="transactions-section glass-card">
+            <h3>Recent Transactions</h3>
+            <div id="transactionsList"></div>
+        </section>
+    </main>
+    <div id="dashboardError" class="error-msg"></div>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>
